@@ -9,7 +9,7 @@ body {
     font-family: "Poppins", Arial, Helvetica, sans-serif;
     line-height: 1.6;
     background-color: #247e96;
-    background-image: url("bone-paw.jpg");
+    background-image: url("../images/bone-paw.jpg");
     color: #1a2530;
 }
 
@@ -163,26 +163,6 @@ footer {
     grid-template-columns: 1fr;
     gap: 1.25rem;
 }
-
-/* Media Query 3: Narrow Mobile Screens (360px and below) */
-@media screen and (max-width: 360px) {
-    header {
-        padding: 1rem 0.5rem;
-    }
-
-    header h1 {
-        font-size: 1.35rem;
-    }
-
-    main {
-        margin: 1rem 0.5rem;
-        padding: 1rem;
-    }
-
-    .nav-list a {
-        padding: 0.45rem 0.75rem;
-        font-size: 0.9rem;
-    }
     /* Responsive YouTube Video Container */
 .video-section {
     max-width: 800px;
@@ -206,4 +186,24 @@ footer {
     height: 100%;
     border: 0;
 }
+/* Media Query 3: Narrow Mobile Screens (360px and below) */
+ {
+    header {
+        padding: 1rem 0.5rem;
+    }
+
+    header h1 {
+        font-size: 1.35rem;
+    }
+
+    main {
+        margin: 1rem 0.5rem;
+        padding: 1rem;
+    }
+
+    .nav-list a {
+        padding: 0.45rem 0.75rem;
+        font-size: 0.9rem;
+    }
+
 }
