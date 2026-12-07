@@ -187,7 +187,7 @@ footer {
     border: 0;
 }
 /* Media Query 3: Narrow Mobile Screens (360px and below) */
- {
+ updated
     header {
         padding: 1rem 0.5rem;
     }
@@ -206,4 +206,4 @@ footer {
         font-size: 0.9rem;
     }
 
-}
+
