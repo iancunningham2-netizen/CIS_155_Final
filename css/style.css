@@ -207,7 +207,7 @@ footer {
     }
 
 /* Media Query 3: Narrow Mobile Screens (360px and below) */
- updated
+ @media screen and (max-width: 360px) {
     header {
         padding: 1rem 0.5rem;
     }
@@ -217,7 +217,7 @@ footer {
     }
 
     main {
-        margin: 1rem 0.5rem;
+        margin: 1rem auto;
         padding: 1rem;
     }
 
@@ -225,3 +225,4 @@ footer {
         padding: 0.45rem 0.75rem;
         font-size: 0.9rem;
     }
+ }
